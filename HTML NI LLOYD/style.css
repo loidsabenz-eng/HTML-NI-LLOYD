@@ -1,0 +1,281 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+:root {
+    --white-color: #fff;
+    --dark-color: #252525;
+    --primary-color: #3b141c;
+    --secondary-color: #f3961c;
+    --light-pink-color: #faf4f5;
+    --medium-gray-color: #ccc;
+
+    --font-size-s: 0.9rem;
+    --font-size-n: 1rem;
+    --font-size-m: 1.12rem;
+    --font-size-l: 1.5rem;
+    --font-size-xl: 2rem;
+    --font-size-xxl: 2.3rem;
+
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --border-radius-s: 8px;
+    --border-radius-m: 30%;
+    --border-radius-circle: 50%;
+
+    --site-max-width: 1300px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+}
+
+/* ------------------------------------- */
+/*           CONTAINER SPACING           */
+/* ------------------------------------- */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 30px; /* LEFT & RIGHT SPACE */
+}
+
+/* ------------------------------------- */
+/*             NAVBAR STYLING            */
+/* ------------------------------------- */
+header {
+    position: fixed;
+    width: 100%;
+    background: var(--primary-color);
+}
+
+header .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+/* Logo section */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-logo {
+    width: 40px;
+    height: 40px;
+    background-size: cover;
+    background-position: center;
+}
+
+.logo-text {
+    color: var(--white-color);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-semibold);
+}
+
+/* Menu section */
+.navbar .nav-menu {
+    display: flex;
+    gap: 10px;
+}
+
+.navbar .nav-menu .nav-link {
+    padding: 10px 18px;
+    color: var(--white-color);
+    font-size: var(--font-size-m);
+    border-radius: var(--border-radius-s);
+    transition: 0.3s ease;
+}
+
+.navbar .nav-menu .nav-link:hover {
+    background: var(--secondary-color);
+    color: var(--white-color);
+}
+
+.hero-section {
+    min-height: 100vh;
+    background: var(--primary-color);
+}
+
+/* Fonts import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Reset and base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--primary-color); /* dark coffee brown background */
+    color: white;
+    line-height: 1.5;
+}
+
+/* Navbar - header */
+
+header {
+    position: fixed;
+    background-color: var(--primary-color);
+    padding: 20px 80px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+}
+
+.logo-container .nav-logo {
+    width: 32px;
+    height: 32px;
+    background-image: url('coffee-icon.png'); /* Put your coffee icon URL here */
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+/* Navigation menu */
+
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-link {
+    color: white;
+    font-weight: 500;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: #f7941e; /* orange highlight */
+    color: #3f1d1d;
+}
+
+/* Hero section */
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 90vh;
+    padding: 0 80px;
+    gap: 50px;
+}
+
+/* Text content */
+
+.section-content {
+    max-width: 600px;
+}
+
+.title {
+    font-family: 'Brush Script MT', cursive, sans-serif;
+    font-size: 80px;
+    color: #f7941e;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 17px;
+    color: #ddd;
+    margin-bottom: 40px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.button-order-now {
+    background-color: #f7941e;
+    color: #3f1d1d;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.button-order-now:hover {
+    background-color: #d97c12;
+    color: white;
+}
+
+.button-contact-us {
+    border: 2px solid white;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.button-contact-us:hover {
+    background-color: white;
+    color: #3f1d1d;
+}
+
+/* Hero image */
+
+.hero-image-wrapper {
+    max-width: 500px;
+    width: 100%;
+    padding-top: 70px;
+}
+.hero-image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
+
